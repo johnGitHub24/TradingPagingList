@@ -8,9 +8,13 @@
           <i class="bi bi-bar-chart-line-fill me-2 text-primary"></i>
           TradingPagingList
         </a>
-        <span class="navbar-text text-secondary small">
-          Spring Boot 3 · Vue 3 · Server-Side Pagination
-        </span>
+        <div class="d-flex align-items-center gap-3 ms-auto">
+          <a class="btn btn-sm btn-outline-info" href="/docs/glossary.html" target="_blank" rel="noopener" data-testid="nav-glossary">名詞小辭典</a>
+          <a class="btn btn-sm btn-warning" href="/manual/%E6%93%8D%E4%BD%9C%E6%89%8B%E5%86%8A.html" target="_blank" rel="noopener" data-testid="nav-manual">操作手冊</a>
+          <span class="navbar-text text-secondary small">
+            Spring Boot 3 · Vue 3 · Server-Side Pagination
+          </span>
+        </div>
       </div>
     </nav>
 
